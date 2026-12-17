@@ -100,3 +100,8 @@ You should locate the correct version of libpthread.so on your box.
 ``` shell
 locate libpthread.so
 ```
+
+## See also
+
+[Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) — commercial Lua/Luau virtualizer with GUI, CLI, and API.
+
